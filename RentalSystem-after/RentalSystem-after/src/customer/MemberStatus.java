@@ -2,8 +2,7 @@ package customer;
 
 // REFACTORED:
 //  - Replace Type Code with Enum: gantikan String memberStatus
-//  - Replace Conditional with Polymorphism: switch statement diskon
-//    sekarang jadi method applyDiscount() di tiap enum value
+//  - Replace Conditional with Polymorphism: switch statement diskon sekarang jadi method applyDiscount() di tiap enum value
 public enum MemberStatus {
     REGULAR {
         @Override
